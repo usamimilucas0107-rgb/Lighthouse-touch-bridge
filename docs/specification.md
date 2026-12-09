@@ -726,7 +726,7 @@ search path, current directory, or a filename-only load. Initialization shall
 request the public C ABI minor version 64 and an invisible session. The adapter
 shall guard x64 struct sizes and contract-bearing offsets before sampling;
 managed tests additionally pin the consumed layouts. The
-[interop reference](../src/Ltb.MetaLink/Interop/README.md) records the sizes
+[interop reference](https://github.com/Meta-Develop/Lighthouse-touch-bridge/blob/main/src/Ltb.MetaLink/Interop/README.md) records the sizes
 and the separate official-header Windows ABI-oracle gate for the large
 by-value tracking-state return.
 
